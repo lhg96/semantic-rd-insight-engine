@@ -151,7 +151,8 @@ pytest tests/
 
 ## 📜 License / 라이선스
 
-MIT License.
+CC BY-NC 4.0 (Creative Commons Attribution-NonCommercial 4.0).  
+비영리 목적 사용은 자유롭게 가능하며, 상업적 사용 시 별도 허가가 필요합니다.
 
 ## 👤 Author / 작성자
 
