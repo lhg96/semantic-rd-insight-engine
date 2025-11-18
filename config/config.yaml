@@ -1,0 +1,76 @@
+# Application Configuration
+app:
+  name: "Semantic R&D Insight Engine"
+  version: "0.1.0"
+  environment: "development"
+
+# Data Collection
+collection:
+  patent:
+    enabled: true
+    api_key: ${KIPRIS_API_KEY}
+    max_results: 100
+  
+  announcement:
+    enabled: true
+    sources:
+      - k-startup
+      - ntis
+    max_results: 50
+  
+  paper:
+    enabled: true
+    sources:
+      - arxiv
+      - semantic-scholar
+    max_results: 50
+
+# Text Processing
+preprocessing:
+  clean_html: true
+  remove_tables: true
+  sentence_split: true
+  chunk_size: 512
+  chunk_overlap: 50
+
+# Embedding
+embedding:
+  model_name: "jhgan/ko-sbert-nli"
+  batch_size: 32
+  device: "cpu"  # or 'cuda'
+  normalize: false
+
+# Vector Database
+vectordb:
+  type: "qdrant"
+  host: "localhost"
+  port: 6333
+  collection_name: "documents"
+  vector_size: 768
+  distance_metric: "Cosine"
+
+# API Settings
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true
+  workers: 1
+  
+  search:
+    default_limit: 10
+    max_limit: 100
+    default_threshold: 0.5
+
+# Paths
+paths:
+  data_dir: "./data"
+  raw_data: "./data/raw"
+  processed_data: "./data/processed"
+  models: "./models"
+  logs: "./logs"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "./logs/app.log"
