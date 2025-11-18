@@ -9,6 +9,8 @@
 Semantic search pipeline for patents, gov calls, papers, and PDFs using KSS-based preprocessing, KoSentenceBERT embeddings, and Qdrant with a FastAPI interface.  
 한국어 특허·사업공고·논문·기술자료를 수집·임베딩해 의미 기반 검색을 제공합니다.
 
+![App main view](screenshots/main.png)
+
 ## 📋 Overview / 개요
 
 - Collect patents (KIPRIS), government calls (K-Startup, NTIS), papers (arXiv, Semantic Scholar), and PDF tech docs.  
